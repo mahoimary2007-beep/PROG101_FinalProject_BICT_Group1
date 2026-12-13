@@ -1,13 +1,13 @@
 # STUDENT REGISTRATION PROCESS SYSTEM
 
-##Introduction
+## Introduction
 The Student Registration Process System is a proposed software design aimed at making student registration more organized. It provides a structured method of collecting, checking and confirming student information.
 This project focuses on system design and programming logic rather than developing a fully working application.
 
-##Aim of the Project
+## Aim of the Project
 To design a simple and organized Student Registration Process System that makes it easier to collect, check and confirm student registration information.
 
-##Objectives
+## Objectives
 - Identify problems associated with manual student registration.
 - Design an organized registration process.
 - Collect students' personal and academic information.
@@ -22,7 +22,7 @@ To design a simple and organized Student Registration Process System that makes 
 - Registration confirmation.
 - Option to register another student.
 
-##System Design
+## System Design
 The project uses the following programming and problem-solving concepts:
 - Computational Thinking
 - Requirements Analysis
@@ -41,7 +41,7 @@ Limitations:
 - Does not check programme eligibility.
 - Does not connect to an existing school database.
 
-##Algorithm Design Of The Student Registration Process Design
+## Algorithm Design Of The Student Registration Process Design
 - Pseudocode
 START
  DECLARE studentName, studentID, phoneNumber as STRING
@@ -117,13 +117,13 @@ END
 
 <img width="1216" height="1046" alt="WhatsApp Image 2026-11-23 at 04 49 53 (3)" src="https://github.com/user-attachments/assets/9f10766c-19c2-41fe-9890-4cfb9b4d1588" />
 
-##Expected Outcome
+## Expected Outcome
 The project demonstrates how a structured registration process can reduce incomplete information, minimize errors and make student registration more organized.
 
-##Conclusion
+## Conclusion
 The project provides a logical foundation for a proposed student registration solution and demonstrates how computational thinking and programming concepts can be applied to real-life problems.
 
-##Project Contributors
+## Project Contributors
 - Mary R.M. Mahoi
 - Alhassan M. Kamara
 - Lamin S. Mansaray
